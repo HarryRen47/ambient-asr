@@ -1,0 +1,26 @@
+# Core pipeline v2.4 dependencies (tested on Python 3.10 + CUDA 12.8; adjust torch/triton for your OS)
+torch>=2.1
+torchaudio>=2.1
+numpy
+scipy
+soundfile
+huggingface_hub
+funasr>=1.4
+modelscope
+transformers>=4.51
+peft
+accelerate
+sentencepiece
+kaldi_native_fbank==1.22.4
+kaldiio==2.18.0
+textgrid==1.6.1
+pypinyin
+rapidfuzz
+scikit-learn
+
+# Optional / Legacy: only required when explicitly running `--diarizer pyannote` or `--post-llm`
+# pyannote.audio>=4.0
+# triton-windows>=3.0; sys_platform == "win32"
+
+# Annotation UI
+flask>=3.0

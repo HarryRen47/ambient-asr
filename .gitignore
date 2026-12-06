@@ -1,0 +1,47 @@
+# Python environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+venv/
+.venv/
+
+# Audio recordings (never commit personal audio)
+audio/
+longaudio/
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# Outputs & biometric speaker memory (never commit transcripts or voiceprints)
+final_output/
+final_output_v2/
+output/
+speaker_db/
+speaker_memory/
+speaker_memory_v2/
+*.npy
+*.npz
+*.npz.tmp
+*.pkl
+*.s*.pkl
+
+# Secrets, local config, databases & OS artifacts
+.env
+.env.*
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.log
+.DS_Store
+Thumbs.db
