@@ -1183,7 +1183,7 @@ def ingest_phone_overrides(
     final_out: Path,
     overrides: List[dict],
 ) -> dict:
-    """Apply iPhone speakerNameOverrides down to exact dialogue turns & feed clean labels into SpeakerMemory."""
+    """Apply external speakerNameOverrides down to exact dialogue turns & feed clean labels into SpeakerMemory."""
     if not overrides:
         return {"ok": True, "applied_turns": 0, "updated_files": 0, "enrolled_protos": 0, "cohort_added": 0}
 

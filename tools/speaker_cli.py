@@ -45,7 +45,7 @@ def main(argv=None) -> int:
     p_enr.add_argument("--fks", nargs="*", default=[])
     p_enr.add_argument("--fks-json", default="")
 
-    p_ov = sub.add_parser("ingest-overrides", help="Apply phone speakerNameOverrides JSON into local corpus & memory.")
+    p_ov = sub.add_parser("ingest-overrides", help="Apply external speakerNameOverrides JSON into local corpus & memory.")
     p_ov.add_argument("--overrides-json", required=True, help="Path to JSON list or {overrides:[...]}")
 
     args = ap.parse_args(argv)
